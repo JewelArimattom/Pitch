@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoLoop: Comprehensive Investor Pitch Deck</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 50%, #f0fdf4 100%);
+            padding: 2rem 1rem;
+        }
+        .gradient-text {
+            background: linear-gradient(to right, #10b981, #0ea5e9);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .slide {
+            page-break-after: always;
+            margin-bottom: 3rem;
+        }
+        @media print {
+            .slide { page-break-after: always; }
+        }
+        .stat-card {
+            transition: transform 0.3s ease;
+        }
+        .stat-card:hover {
+            transform: translateY(-5px);
+        }
+    </style>
+</head>
+<body class="text-gray-800">
+
+    <div class="max-w-7xl mx-auto space-y-8">
+
+        <!-- SLIDE 1: Cover Slide -->
+        <div class="slide bg-gradient-to-br from-emerald-600 via-emerald-500 to-teal-500 rounded-3xl shadow-2xl p-12 md:p-16 text-white text-center">
+            <div class="flex justify-center items-center space-x-4 mb-6">
+                <svg class="w-20 h-20" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M16.023 9.348h4.992v-.001M2.985 19.644v-4.992m0 0h4.992m-4.993 0l3.181 3.183a8.25 8.25 0 0011.667 0l3.181-3.183m-4.991-2.691V5.25a3.375 3.375 0 00-3.375-3.375H8.25a3.375 3.375 0 00-3.375 3.375v5.25m-4.992 0h4.992" />
+                </svg>
+                <h1 class="text-6xl md:text-7xl font-black">EcoLoop</h1>
+            </div>
+            <p class="text-2xl md:text-3xl font-semibold mb-8">Transforming Waste Management Through Technology</p>
+            <div class="border-t-2 border-white/30 pt-8 mt-8">
+                <p class="text-xl mb-4">Kerala's Trusted E-Waste Recycling Platform</p>
+                <p class="text-lg opacity-90">Connecting Households • Empowering Collectors • Protecting Environment</p>
+            </div>
+            <div class="mt-12 flex flex-wrap justify-center gap-6">
+                <div class="bg-white/20 backdrop-blur-lg px-6 py-3 rounded-full">
+                    <p class="text-sm font-semibold">📍 Pala, Kottayam, Kerala</p>
+                </div>
+                <div class="bg-white/20 backdrop-blur-lg px-6 py-3 rounded-full">
+                    <p class="text-sm font-semibold">🌐 ecoloop.earth</p>
+                </div>
+                <div class="bg-white/20 backdrop-blur-lg px-6 py-3 rounded-full">
+                    <p class="text-sm font-semibold">📧 ecoloop.earth@gmail.com</p>
+                </div>
+            </div>
+        </div>
+
+        </div>
+
+        <!-- SLIDE 2: The Problem - Detailed -->
+        <div class="slide bg-white rounded-3xl shadow-2xl p-8 md:p-12">
+            <h2 class="text-4xl font-black mb-8 text-center">
+                <span class="gradient-text">The Problem</span>
+            </h2>
+            
+            <div class="grid md:grid-cols-2 gap-8 mb-8">
+                <div class="bg-red-50 p-6 rounded-2xl border-l-4 border-red-500">
+                    <h3 class="text-2xl font-bold text-red-700 mb-4">🏙️ Urban Waste Crisis in Kerala</h3>
+                    <ul class="space-y-3 text-gray-700">
+                        <li>• <strong>3,000+ tonnes</strong> of e-waste generated annually in Kerala</li>
+                        <li>• <strong>70% of households</strong> don't know proper disposal methods</li>
+                        <li>• <strong>Landfills overflowing</strong> - 15-year capacity exhausted in 5 years</li>
+                        <li>• <strong>₹500 Cr+ economic loss</strong> from recyclable materials wasted</li>
+                    </ul>
+                </div>
+
+                <div class="bg-orange-50 p-6 rounded-2xl border-l-4 border-orange-500">
+                    <h3 class="text-2xl font-bold text-orange-700 mb-4">😞 Consumer Pain Points</h3>
+                    <ul class="space-y-3 text-gray-700">
+                        <li>• No <strong>convenient disposal</strong> options</li>
+                        <li>• <strong>Untrusted collectors</strong> - fear of theft/fraud</li>
+                        <li>• <strong>Unclear pricing</strong> - feel cheated</li>
+                        <li>• Waste accumulates at home</li>
+                        <li>• <strong>Zero transparency</strong> on environmental impact</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-yellow-50 p-6 rounded-2xl border-l-4 border-yellow-500">
+                    <h3 class="text-2xl font-bold text-yellow-700 mb-4">🚚 Collector Challenges</h3>
+                    <ul class="space-y-3 text-gray-700">
+                        <li>• <strong>No digital tools</strong> - rely on personal contacts</li>
+                        <li>• <strong>Irregular income</strong> - uncertain daily earnings</li>
+                        <li>• <strong>Route inefficiency</strong> - waste time & fuel</li>
+                        <li>• <strong>Limited market access</strong> - poor bargaining power</li>
+                        <li>• Stigma & lack of professionalization</li>
+                    </ul>
+                </div>
+
+                <div class="bg-purple-50 p-6 rounded-2xl border-l-4 border-purple-500">
+                    <h3 class="text-2xl font-bold text-purple-700 mb-4">⚖️ Regulatory Pressure</h3>
+                    <ul class="space-y-3 text-gray-700">
+                        <li>• <strong>E-Waste Management Rules 2016</strong> mandate proper disposal</li>
+                        <li>• <strong>Extended Producer Responsibility (EPR)</strong> requirements</li>
+                        <li>• <strong>Penalties up to ₹1 lakh</strong> for violations</li>
+                        <li>• Growing compliance burden on businesses</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="mt-8 bg-gradient-to-r from-red-100 to-orange-100 p-6 rounded-2xl text-center">
+                <p class="text-2xl font-bold text-red-800">
+                    ⚠️ Current System: Fragmented, Inefficient, Unsustainable
+                </p>
+                <p class="text-gray-700 mt-2">Market needs a <strong>digital transformation</strong> urgently</p>
+            </div>
+        </div>
+
+        <!-- SLIDE 3: The Solution - Detailed -->
+        <div class="slide bg-white rounded-3xl shadow-2xl p-8 md:p-12">
+            <h2 class="text-4xl font-black mb-8 text-center">
+                <span class="gradient-text">Our Solution</span>
+            </h2>
+
+            <div class="text-center mb-8">
+                <p class="text-2xl text-gray-700 mb-4">
+                    <strong>EcoLoop:</strong> A Digital Marketplace Connecting All Stakeholders
+                </p>
+                <p class="text-lg text-gray-600">Three-sided platform solving pain points for everyone</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-6 mb-8">
+                <!-- For Households -->
+                <div class="bg-gradient-to-br from-blue-50 to-cyan-50 p-6 rounded-2xl border-2 border-blue-200 stat-card">
+                    <div class="text-5xl mb-4 text-center">🏠</div>
+                    <h3 class="text-2xl font-bold text-blue-800 mb-4 text-center">For Households</h3>
+                    <ul class="space-y-2 text-gray-700 text-sm">
+                        <li>✅ <strong>Schedule free pickup</strong> in 3 clicks</li>
+                        <li>✅ <strong>Price transparency</strong> - know value before collection</li>
+                        <li>✅ <strong>Verified collectors</strong> - background checked</li>
+                        <li>✅ <strong>Instant payment</strong> - cash or digital</li>
+                        <li>✅ <strong>Impact tracking</strong> - see CO₂ saved</li>
+                        <li>✅ <strong>Eco rewards</strong> - redeem for discounts</li>
+                    </ul>
+                </div>
+
+                <!-- For Collectors -->
+                <div class="bg-gradient-to-br from-green-50 to-emerald-50 p-6 rounded-2xl border-2 border-green-200 stat-card">
+                    <div class="text-5xl mb-4 text-center">👷</div>
+                    <h3 class="text-2xl font-bold text-green-800 mb-4 text-center">For Collectors</h3>
+                    <ul class="space-y-2 text-gray-700 text-sm">
+                        <li>✅ <strong>Job marketplace</strong> - find pickups nearby</li>
+                        <li>✅ <strong>Route optimization</strong> - maximize earnings</li>
+                        <li>✅ <strong>Digital payments</strong> - secure transactions</li>
+                        <li>✅ <strong>Inventory tracking</strong> - manage stock</li>
+                        <li>✅ <strong>Fair pricing</strong> - transparent rates</li>
+                        <li>✅ <strong>Grow business</strong> - expand customer base</li>
+                    </ul>
+                </div>
+
+                <!-- Platform Benefits -->
+                <div class="bg-gradient-to-br from-purple-50 to-pink-50 p-6 rounded-2xl border-2 border-purple-200 stat-card">
+                    <div class="text-5xl mb-4 text-center">⚡</div>
+                    <h3 class="text-2xl font-bold text-purple-800 mb-4 text-center">Platform Benefits</h3>
+                    <ul class="space-y-2 text-gray-700 text-sm">
+                        <li>✅ <strong>Real-time matching</strong> - AI-powered</li>
+                        <li>✅ <strong>Trust & safety</strong> - ratings & reviews</li>
+                        <li>✅ <strong>Analytics dashboard</strong> - insights for all</li>
+                        <li>✅ <strong>Compliance tools</strong> - auto-generate reports</li>
+                        <li>✅ <strong>Environmental impact</strong> - carbon tracking</li>
+                        <li>✅ <strong>Community building</strong> - social features</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="bg-gradient-to-r from-emerald-100 to-teal-100 p-8 rounded-2xl">
+                <h3 class="text-2xl font-bold text-emerald-900 mb-4 text-center">✨ Unique Value Propositions</h3>
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div>
+                        <h4 class="font-bold text-emerald-800 mb-2">🎮 Gamification</h4>
+                        <p class="text-gray-700">Eco-points, leaderboards, badges - making recycling fun and engaging</p>
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-emerald-800 mb-2">🔒 Trust & Verification</h4>
+                        <p class="text-gray-700">Background-checked collectors, ratings, secure payments</p>
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-emerald-800 mb-2">📊 Data-Driven Insights</h4>
+                        <p class="text-gray-700">Market pricing, environmental impact, optimization algorithms</p>
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-emerald-800 mb-2">🌱 ESG Compliance</h4>
+                        <p class="text-gray-700">Auto-generated reports, carbon credit potential, sustainability tracking</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- SLIDE 4: Market Opportunity - Detailed -->
+        <div class="slide bg-white rounded-3xl shadow-2xl p-8 md:p-12">
+            <h2 class="text-4xl font-black mb-8 text-center">
+                <span class="gradient-text">Market Opportunity</span>
+            </h2>
+
+            <div class="grid md:grid-cols-2 gap-8 mb-8">
+                <div class="bg-gradient-to-br from-blue-50 to-indigo-50 p-6 rounded-2xl">
+                    <h3 class="text-2xl font-bold text-indigo-800 mb-4">🌍 Global Context</h3>
+                    <ul class="space-y-3 text-gray-700">
+                        <li>• <strong>53.6 million tonnes</strong> global e-waste (2019)</li>
+                        <li>• Growing at <strong>3-4% annually</strong></li>
+                        <li>• Only <strong>17.4% recycled</strong> globally</li>
+                        <li>• <strong>$62.5 billion</strong> worth of materials wasted</li>
+                        <li>• Asia-Pacific: <strong>largest e-waste generator</strong></li>
+                    </ul>
+                </div>
+
+                <div class="bg-gradient-to-br from-green-50 to-emerald-50 p-6 rounded-2xl">
+                    <h3 class="text-2xl font-bold text-emerald-800 mb-4">🇮🇳 Indian Market</h3>
+                    <ul class="space-y-3 text-gray-700">
+                        <li>• <strong>3.2 million tonnes</strong> e-waste annually</li>
+                        <li>• <strong>₹40,000+ Crore</strong> recyclable material market</li>
+                        <li>• <strong>5th largest</strong> e-waste producer globally</li>
+                        <li>• Growing at <strong>10% CAGR</strong></li>
+                        <li>• <strong>95% informal sector</strong> - ripe for disruption</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="bg-gradient-to-r from-purple-50 to-pink-50 p-6 rounded-2xl mb-8">
+                <h3 class="text-2xl font-bold text-purple-800 mb-4 text-center">🎯 Kerala - Our Beachhead Market</h3>
+                <div class="grid md:grid-cols-4 gap-4 text-center">
+                    <div class="stat-card bg-white p-4 rounded-xl shadow">
+                        <div class="text-3xl font-black text-purple-600">8.5M</div>
+                        <p class="text-gray-600 mt-2">Total Households</p>
+                    </div>
+                    <div class="stat-card bg-white p-4 rounded-xl shadow">
+                        <div class="text-3xl font-black text-purple-600">2M+</div>
+                        <p class="text-gray-600 mt-2">Urban Households</p>
+                    </div>
+                    <div class="stat-card bg-white p-4 rounded-xl shadow">
+                        <div class="text-3xl font-black text-purple-600">3K+</div>
+                        <p class="text-gray-600 mt-2">Tonnes E-waste/yr</p>
+                    </div>
+                    <div class="stat-card bg-white p-4 rounded-xl shadow">
+                        <div class="text-3xl font-black text-purple-600">5K+</div>
+                        <p class="text-gray-600 mt-2">Active Collectors</p>
+                    </div>
+                </div>
+            </div>
+
+            
+        </div>
+
+        
+        
+
+        
+      
+
+       
+        
+   
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+            <!-- 1. The Problem -->
+            <div class="bg-red-50 p-6 rounded-2xl border-2 border-red-100">
+                <h2 class="text-2xl font-bold text-red-600 mb-4">1. Problem: Urban Waste Crisis</h2>
+                <ul class="space-y-3 text-gray-700">
+                    <li>🗑️ <strong>65M Tonnes</strong> waste annually in India.</li>
+                    <li>📉 <strong>30%+ recyclable</strong> but wasted in landfills.</li>
+                    <li>⚠️ Poor segregation, costly compliance for businesses.</li>
+                </ul>
+            </div>
+
+            <!-- 2. The Solution -->
+            <div class="bg-sky-50 p-6 rounded-2xl border-2 border-sky-100">
+                <h2 class="text-2xl font-bold text-sky-600 mb-4">2. Solution: A Digital Ecosystem</h2>
+                <ul class="space-y-2 text-gray-700">
+                    <li>📱 <strong>Households:</strong> Gamified pickup & rewards app.</li>
+                    <li>🚚 <strong>Kabadiwalas:</strong> Marketplace to sell waste.</li>
+                    <li>🏢 <strong>Businesses:</strong> Compliance dashboards auto-generate govt reports (sticky & must-have).</li>
+                </ul>
+            </div>
+
+            <!-- 3. Market Opportunity -->
+            <div class="bg-emerald-50 p-6 rounded-2xl border-2 border-emerald-100">
+                <h2 class="text-2xl font-bold text-emerald-600 mb-4">3. Market Opportunity</h2>
+                <ul class="space-y-3 text-gray-700">
+                    <li>💰 <strong>₹40,000+ Cr</strong> annual recyclable market in India.</li>
+                    <li>🎯 <strong>₹400 Cr</strong> revenue at just 1% share.</li>
+                    <li>🦄 <strong>Unicorn Potential</strong> with global scalability.</li>
+                </ul>
+            </div>
+
+            <!-- 4. Business Model -->
+            <div class="bg-indigo-50 p-6 rounded-2xl border-2 border-indigo-100 lg:col-span-2">
+                <h2 class="text-2xl font-bold text-indigo-600 mb-4">4. Business Model</h2>
+                <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4 text-center">
+                    <div>
+                        <div class="text-3xl">📈</div>
+                        <h3 class="font-bold">Commission</h3>
+                        <p class="text-sm text-gray-600">5-10% on waste trades</p>
+                    </div>
+                    <div>
+                        <div class="text-3xl">💻</div>
+                        <h3 class="font-bold">SaaS Fees</h3>
+                        <p class="text-sm text-gray-600">Compliance dashboards</p>
+                    </div>
+                    <div>
+                        <div class="text-3xl">🌿</div>
+                        <h3 class="font-bold">Carbon Credits</h3>
+                        <p class="text-sm text-gray-600">$5–20 per tonne</p>
+                    </div>
+                    <div>
+                        <div class="text-3xl">🎁</div>
+                        <h3 class="font-bold">Brand Rewards</h3>
+                        <p class="text-sm text-gray-600">Sponsored incentives</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 4.5 Revenue Scaling Strategy: Vertical Integration -->
+            <div class="bg-gradient-to-br from-green-50 to-emerald-50 p-6 rounded-2xl border-2 border-emerald-200 lg:col-span-3">
+                <h2 class="text-2xl font-bold text-emerald-700 mb-4">📦 Vertical Integration: Direct Collection & Recycling</h2>
+                <div class="bg-white p-6 rounded-xl mb-4">
+                    <p class="text-gray-700 mb-4"><strong>Phase 1 (Years 1-2):</strong> Platform Marketplace Model</p>
+                    <p class="text-sm text-gray-600 mb-4">Connect households with independent collectors. Take 5-10% commission on transactions.</p>
+                    
+                    <div class="border-t-2 border-emerald-200 pt-4 mt-4">
+                        <p class="text-gray-700 mb-4"><strong>Phase 2 (Year 3+):</strong> Own Fleet & Recycling Operations 🚀</p>
+                        <p class="text-sm text-gray-600 mb-4">When user base reaches <strong>10,000+ households</strong>, launch direct collection:</p>
+                    </div>
+                </div>
+
+                <div class="grid md:grid-cols-3 gap-4 mb-4">
+                    
+
+                    <div class="bg-gradient-to-br from-purple-500 to-pink-500 text-white p-5 rounded-xl shadow-lg">
+                        <div class="text-4xl mb-2">🏭</div>
+                        <h3 class="font-bold text-lg mb-2">Sorting Center</h3>
+                        <ul class="text-sm space-y-1 opacity-90">
+                            <li>• Central warehouse</li>
+                            <li>• Material segregation</li>
+                            <li>• Quality grading</li>
+                            <li>• Bulk aggregation</li>
+                        </ul>
+                    </div>
+
+                    <div class="bg-gradient-to-br from-orange-500 to-red-500 text-white p-5 rounded-xl shadow-lg">
+                        <div class="text-4xl mb-2">💰</div>
+                        <h3 class="font-bold text-lg mb-2">Direct Sales</h3>
+                        <ul class="text-sm space-y-1 opacity-90">
+                            <li>• Sell to recyclers</li>
+                            <li>• Better margins</li>
+                            <li>• Bulk pricing power</li>
+                            <li>• Export potential</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="bg-gradient-to-r from-emerald-600 to-green-600 text-white p-6 rounded-xl">
+                    <h3 class="font-bold text-xl mb-3 text-center">💎 Revenue Transformation</h3>
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div>
+                            <p class="font-bold mb-2">📊 Marketplace Model (Current)</p>
+                            <ul class="text-sm space-y-1 opacity-90">
+                                <li>• Revenue: 5-10% commission</li>
+                                <li>• Example: ₹200 transaction = ₹10-20 revenue</li>
+                                <li>• Low margins, high volume needed</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <p class="font-bold mb-2">🚀 Direct Collection (Future)</p>
+                            <ul class="text-sm space-y-1 opacity-90">
+                                <li>• Revenue: <strong>Full margin (30-50%)</strong></li>
+                                <li>• Example: Buy ₹200, Sell ₹300 = <strong>₹100 profit</strong></li>
+                                <li>• <strong>10x higher margins</strong> per transaction</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="grid md:grid-cols-2 gap-4 mt-4">
+                    <div class="bg-yellow-50 p-4 rounded-xl border-2 border-yellow-200">
+                        <h4 class="font-bold text-yellow-800 mb-2">📈 Scaling Economics</h4>
+                        <ul class="text-sm text-gray-700 space-y-1">
+                            <li>• <strong>10,000 households</strong> = 500+ kg/day collection</li>
+                            <li>• <strong>₹15,000/day</strong> waste purchase</li>
+                            <li>• <strong>₹22,500/day</strong> recycler sales</li>
+                            <li>• <strong>₹7,500/day net</strong> = <strong>₹2.25L/month profit</strong></li>
+                        </ul>
+                    </div>
+
+                    <div class="bg-blue-50 p-4 rounded-xl border-2 border-blue-200">
+                        <h4 class="font-bold text-blue-800 mb-2">🎯 Strategic Benefits</h4>
+                        <ul class="text-sm text-gray-700 space-y-1">
+                            <li>• <strong>Control quality:</strong> Ensure proper recycling</li>
+                            <li>• <strong>Better pricing:</strong> Bulk negotiation power</li>
+                            <li>• <strong>Brand trust:</strong> Own the customer experience</li>
+                            <li>• <strong>Data insights:</strong> Material trends & pricing</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="bg-gradient-to-r from-purple-100 to-pink-100 p-4 rounded-xl mt-4 text-center">
+                    <p class="text-gray-800 font-bold text-lg">
+                        🎯 <strong>Goal:</strong> Transform from <span class="text-purple-700">Marketplace Platform</span> to <span class="text-emerald-700">Vertically Integrated Recycling Company</span>
+                    </p>
+                    <p class="text-sm text-gray-600 mt-2">Capture full value chain → Higher margins → Sustainable profitability</p>
+                </div>
+            </div>
+
+            <!-- 5. Competitive Advantage -->
+            <div class="bg-amber-50 p-6 rounded-2xl border-2 border-amber-100">
+                <h2 class="text-2xl font-bold text-amber-600 mb-4">5. Competitive Advantage</h2>
+                <ul class="space-y-2 text-gray-700 list-disc list-inside">
+                    <li><strong>Asset-Light:</strong> No trucks/landfills, pure tech.</li>
+                    <li><strong>Gamified:</strong> Engages households & youth.</li>
+                    <li><strong>Sticky B2B:</strong> Compliance reports = must-have.</li>
+                    <li><strong>Network Effect:</strong> More users = more value.</li>
+                </ul>
+            </div>
+
+            <!-- 6. Roadmap -->
+            <div class="bg-gray-50 p-6 rounded-2xl border-2 border-gray-200 lg:col-span-3">
+                <h2 class="text-2xl font-bold text-gray-700 mb-4 text-center">6. Go-to-Market Roadmap</h2>
+                <div class="flex flex-col md:flex-row justify-between items-center text-center space-y-4 md:space-y-0">
+                    <!-- Phase 1 -->
+                    <div class="flex-1">
+                        <div class="bg-emerald-500 text-white w-16 h-16 rounded-full flex items-center justify-center text-2xl font-bold mx-auto">1</div>
+                        <h3 class="font-bold mt-2">Pilot MVP</h3>
+                        <p class="text-sm text-gray-600">1 society, 100 homes</p>
+                    </div>
+                    <div class="flex-1 text-gray-300 text-2xl font-light hidden md:block">▶</div>
+                    <!-- Phase 2 -->
+                    <div class="flex-1">
+                        <div class="bg-sky-500 text-white w-16 h-16 rounded-full flex items-center justify-center text-2xl font-bold mx-auto">2</div>
+                        <h3 class="font-bold mt-2">City Scale</h3>
+                        <p class="text-sm text-gray-600">10k homes, 1 city</p>
+                    </div>
+                    <div class="flex-1 text-gray-300 text-2xl font-light hidden md:block">▶</div>
+                    <!-- Phase 3 -->
+                    <div class="flex-1">
+                        <div class="bg-indigo-500 text-white w-16 h-16 rounded-full flex items-center justify-center text-2xl font-bold mx-auto">3</div>
+                        <h3 class="font-bold mt-2">National & Global</h3>
+                        <p class="text-sm text-gray-600">Scale across India → SE Asia</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 7. Financial Projection -->
+            <div class="bg-green-50 p-6 rounded-2xl border-2 border-green-100 lg:col-span-3">
+                <h2 class="text-2xl font-bold text-green-700 mb-4 text-center">7. Financial Projection</h2>
+                <ul class="space-y-2 text-gray-700 text-center">
+                    <li>📅 <strong>Year 1:</strong> Pilot → ₹10 Lakhs ARR</li>
+                    <li>📅 <strong>Year 3:</strong> 10 Cities → ₹50 Cr ARR</li>
+                    <li>📅 <strong>Year 5:</strong> Pan-India & SE Asia → ₹300 Cr+ ARR</li>
+                </ul>
+            </div>
+
+            <!-- 8. Impact -->
+            <div class="bg-purple-50 p-6 rounded-2xl border-2 border-purple-100 lg:col-span-3">
+                <h2 class="text-2xl font-bold text-purple-700 mb-4 text-center">8. ESG & Impact</h2>
+                <p class="text-center text-gray-700">Every tonne recycled = 1 tonne CO₂ saved → monetizable as carbon credits. <br> EcoLoop aligns with ESG goals, creating <strong>profit + sustainability</strong>.</p>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
